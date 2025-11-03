@@ -1,0 +1,7 @@
+.btn, .btn:link, .btn:visited {
+  padding: 15px 40px;
+  font-size: 16px;
+  border: 0px;
+  border-radius: 10px;
+  cursor: pointer;
+}

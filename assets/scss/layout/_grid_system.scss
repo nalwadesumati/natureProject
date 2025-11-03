@@ -1,0 +1,26 @@
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  width: 90%;
+}
+
+.row {
+  display: flex;
+}
+[class^="col-"] {
+  padding: 0 15px;
+}
+
+.col-3 {
+  width: calc(100% * 3 / 12);
+  flex: 0 0 calc(100% * 3 / 12);
+}
+
+.col-6 {
+  width: calc(100% * 6 / 12);
+  flex: 0 0 calc(100% * 6 / 12);
+}
+.col-12 {
+  width: calc(100% * 12 / 12);
+  flex: 0 0 calc(100% * 12 / 12);
+}
